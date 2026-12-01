@@ -1534,3 +1534,136 @@ button:focus-visible,
 		animation-iteration-count: 1 !important;
 	}
 }
+
+/* Responsive typography and spacing refinements */
+body {
+	font-size: 16px;
+}
+
+p {
+	line-height: 1.65;
+}
+
+.header .nav-item-child {
+	font-size: 12px;
+}
+
+.content-lg {
+	padding-top: clamp(64px, 7vw, 88px);
+	padding-bottom: clamp(64px, 7vw, 88px);
+}
+
+.promo-block-title:not(.promo-block-firstname) {
+	font-size: clamp(40px, 5vw, 72px) !important;
+	overflow-wrap: anywhere;
+}
+
+.promo-block-firstname {
+	font-size: clamp(20px, 2.2vw, 28px) !important;
+}
+
+.hero-value-proposition {
+	font-size: clamp(18px, 1.5vw, 21px);
+}
+
+.hero-stat strong {
+	font-size: clamp(24px, 2vw, 28px);
+}
+
+.hero-stat span {
+	font-size: 12px;
+}
+
+.text-right h2 {
+	font-size: 12px;
+}
+
+.text-right p {
+	font-size: 14px;
+}
+
+.presentation {
+	font-size: clamp(16px, 1.6vw, 20px);
+}
+
+.skills-title {
+	font-size: 16px;
+}
+
+.skills-list-item {
+	font-size: 14px;
+}
+
+.card-content h2 {
+	font-size: 20px;
+}
+
+.badge {
+	font-size: 11px;
+}
+
+#contact .col-xs-6 a {
+	overflow-wrap: anywhere;
+}
+
+@media (max-width: 991px) {
+	.promo-block {
+		height: auto;
+		min-height: max(100svh, 672px);
+		padding: 120px 0 64px;
+	}
+
+	.promo-block .row > [class*="col-"] {
+		width: 100%;
+		max-width: 720px;
+	}
+
+	.header .nav-item-child {
+		font-size: 14px;
+	}
+}
+
+@media (max-width: 600px) {
+	.promo-block {
+		min-height: max(100svh, 672px);
+		padding: 112px 0 48px;
+	}
+
+	.promo-block-title:not(.promo-block-firstname) {
+		font-size: clamp(32px, 9.5vw, 52px) !important;
+		letter-spacing: -0.055em;
+	}
+
+	.promo-block-firstname {
+		font-size: clamp(18px, 5vw, 24px) !important;
+	}
+
+	.hero-stats {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 16px 20px;
+		margin-bottom: 24px;
+	}
+
+	.hero-stat strong {
+		font-size: clamp(22px, 6vw, 27px);
+	}
+
+	.hero-cta-group {
+		flex-wrap: wrap;
+		row-gap: 8px;
+	}
+
+	.content-lg {
+		padding-top: 52px;
+		padding-bottom: 52px;
+	}
+
+	.text-justify {
+		text-align: left;
+	}
+
+	.timeline-content,
+	.award-card-body {
+		padding: 18px;
+	}
+}
